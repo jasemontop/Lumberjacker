@@ -1,0 +1,63 @@
+LUMBERJACKER
+
+Extract the ZIP, then open index.html in a modern browser.
+Everything the game needs is inside index.html. It also runs offline.
+
+WASD or arrow keys   Move
+Space                Swing the equipped tool
+Hold Space           Repeat basic swings
+E                    Talk to a character or use a nearby object
+F                    Activate Rush when the meter is full
+T                    Open the tonic pouch
+- and +              Zoom the camera out or in
+Click or tap         Move, chop, or interact
+Shift + click        Walk to the ground under a tree or object
+
+Choose a name, then follow the tutorial. You can replay it from the question
+mark in the left menu. Chop until the tree’s health (HP) reaches zero and the
+tree falls. Trees give coins and experience (XP) to help you level up. For a
+perfect hit, swing again when the white marker is inside the green band.
+Ironroots have a bark layer. Break the bark first, then keep chopping.
+
+Upgrades has five permanent boosts for damage, walk speed, reach, coin rewards,
+and perfect-hit timing. Reach higher levels to buy later upgrades and ranks.
+The first Sharper Axe upgrade is available in the tutorial. Use Tools to buy
+and equip different cutting tools. The Merchant sells tonics for short boosts.
+The Sawsmith helps you practice perfect hits. The Curator sells cosmetics and
+trades extra copies.
+Look for the Merchant along forest trails during short visits away from camp.
+
+Spend coins in Worlds to unlock tougher forests. Each costs much more than
+the last. Five worlds offer different terrain and tougher trees. Stay on
+boardwalks in Amber Wilds, steer carefully across Frostpine ice, step off
+orange vents in Emberwood, and keep cutting to stop Deepwild trees from healing.
+Field Notes in the Quest Log can guide you to camp characters, the Firefly Run,
+or that region's guardian. Perfect swings break guardian armor. When a ranger
+quest is ready, choose Return to Ranger in the forest to walk back and claim
+the reward. Alerts tell you when you can afford new purchases or unlock a world.
+
+All purchases use coins earned in the game. Open crates for cosmetic hats,
+tool skins, trails, and auras. Equip or sell them in the Locker.
+
+Progress is stored in the browser. Use the same browser and file location
+when replacing an existing offline copy. Settings lets you change your name or
+restart progress after a confirmation. Restart keeps your name and preferences.
+
+HOW TO EARN TRAIL SEALS
+
+1. Open the Quest Log (flag icon). Choose Find Work Order, then Start Work Order.
+2. In the Greenwood, use Find Next Tree to walk to a tree marked with white
+   chalk. Chop until it falls. Repeat for all three marked trees.
+3. The coins and one Trail Seal are awarded automatically when the job is done.
+
+Every world has one Work Order and one Trail Seal. You keep all earned seals.
+Some tools and crates unlock when you have enough. Select a Trail Seal
+requirement to see which jobs are finished and where you can earn another seal.
+
+The Crates menu shows the price, requirements, and chances for each cosmetic
+rarity. For the Galaxy Vault, earn all five seals, cut down all five giant
+guardian trees, reach level 29, and save 15,000,000 coins. Open a Prism Reactor
+or Galaxy Vault to earn a Prism Mark or Star Mark. Trade 14 Prism Marks or
+24 Star Marks for a cosmetic of your choice from the matching forge.
+
+Camera shake can be turned off separately from particles in Settings.
